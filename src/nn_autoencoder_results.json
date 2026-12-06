@@ -1,0 +1,33 @@
+{
+  "gradient_check_relative_error": 4.6799720997658195e-08,
+  "mlp_test_accuracy": 0.6,
+  "denoising_noise_sweep": {
+    "noise_0.1": {
+      "sigma": 0.1,
+      "mse": 0.00911,
+      "psnr_db": 20.4
+    },
+    "noise_0.2": {
+      "sigma": 0.2,
+      "mse": 0.02451,
+      "psnr_db": 16.11
+    },
+    "noise_0.3": {
+      "sigma": 0.3,
+      "mse": 0.05139,
+      "psnr_db": 12.89
+    },
+    "noise_0.4": {
+      "sigma": 0.4,
+      "mse": 0.07988,
+      "psnr_db": 10.98
+    }
+  },
+  "anomaly_detection": {
+    "normal_reconstruction_mse": 0.0035499144096831914,
+    "anomaly_reconstruction_mse": 0.2149363598379317,
+    "threshold": 0.10924313712380744,
+    "recall": 1.0,
+    "false_positive_rate": 0.0
+  }
+}
